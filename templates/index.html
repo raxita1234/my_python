@@ -1,0 +1,69 @@
+{% extends 'base.html' %}
+{% load static %}
+
+{% block title %}Home{% endblock title %}
+
+{% block body %}
+
+<div class="container-fluid px-0">
+
+  {% include 'messages.html' %}
+
+
+</div>
+
+
+<!-- About Section -->
+<div class="container my-5">
+  <h1 class="text-center my-3" style="font-size:50px; color:rgb(87,8,8)">CarZest</h1>
+
+  <p class="text-center mt-5" style="font-size:25px; color:rgb(139,21,21)">
+    Wide range of cars from mini size car to luxury cars are available for rent.
+    Available in affordable prices so what are you waiting for?
+    Put on your seatbelt and get ready to enjoy the journey with comfort!!
+  </p>
+
+  <p class="text-center mt-5" style="font-size:25px; color:rgb(139,21,21); font-style:italic">
+    “The world is a book and those who do not travel read only one page.” ~ Saint Augustine.
+  </p>
+</div>
+
+<hr style="height:2px;border-width:0;color:brown;background-color:brown;">
+
+<h3 class="text-center mt-4">CAR GALLERY</h3>
+
+
+<!-- Gallery Section -->
+<div class="container">
+
+  <div class="row my-5">
+    <div class="col-lg-4">
+      <img src="{% static 'v1.jpg' %}" class="img-thumbnail w-100">
+    </div>
+
+    <div class="col-lg-4">
+      <img src="{% static 'car1.jpg' %}" class="img-thumbnail w-100">
+    </div>
+
+    <div class="col-lg-4">
+      <img src="{% static 'car3.webp' %}" class="img-thumbnail w-100">
+    </div>
+  </div>
+
+  <div class="row my-5">
+    <div class="col-lg-4">
+      <img src="{% static 'car2.jpg' %}" class="img-thumbnail w-100">
+    </div>
+
+    <div class="col-lg-4">
+      <img src="{% static 'car5.jpg' %}" class="img-thumbnail w-100">
+    </div>
+
+    <div class="col-lg-4">
+      <img src="{% static 'car4.jpg' %}" class="img-thumbnail w-100">
+    </div>
+  </div>
+
+</div>
+
+{% endblock body %}
